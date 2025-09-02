@@ -1,0 +1,16 @@
+{
+  "name": "workspace-test-package",
+  "version": "1.0.0",
+  "description": "Test package with workspace dependencies and one DC vulnerability",
+  "dependencies": {
+    "express": "^4.18.0",
+    "@repo/shared-utils": "workspace:*",
+    "@repo/core-lib": "workspace:^1.0.0",
+    "nonexistent-test-package-999": "^1.5.0",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@repo/build-tools": "workspace:*"
+  }
+}
